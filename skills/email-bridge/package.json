@@ -1,0 +1,11 @@
+{
+  "name": "email-bridge-skill",
+  "version": "1.0.0",
+  "description": "Claude Code 邮件桥接 Skill — 发送通知 + 远程交互",
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "imap": "^0.8.19",
+    "mailparser": "^3.9.12",
+    "nodemailer": "^9.0.3"
+  }
+}
